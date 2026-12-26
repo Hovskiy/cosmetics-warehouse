@@ -1,0 +1,13 @@
+# Id;Name;Brand;Category;Price;Quantity
+1;Matte Lipstick Ruby;GlowLab;Lipstick;12.50;40
+2;Lip Gloss Crystal;Bellisima;Lipstick;8.90;65
+3;Hydrating Face Cream;PureSkin;Skincare;18.00;25
+4;Vitamin C Serum;PureSkin;Skincare;24.99;12
+5;SPF 50 Sunscreen;SunCare;Skincare;15.75;0
+6;Volume Mascara Black;Bellisima;Eyes;11.20;50
+7;Eyeshadow Palette Nude;GlowLab;Eyes;29.00;8
+8;Liquid Foundation Ivory;VelvetTouch;Face;21.40;30
+9;Compact Powder Beige;VelvetTouch;Face;14.30;22
+10;Argan Oil Shampoo;HairBloom;Haircare;9.99;70
+11;Repair Hair Mask;HairBloom;Haircare;13.60;18
+12;Rose Eau de Parfum;Fleur;Fragrance;54.00;6
